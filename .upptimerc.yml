@@ -1,31 +1,48 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Upptime configuration for the Poh status page (https://status.askpoh.com).
+# Docs: https://upptime.js.org/docs/configuration
+owner: davidkorff
+repo: poh-status
+
+# GH_PAT is passed to the workflows separately; no other secrets are used.
+secrets: []
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  # The hub's /health returns 503 when the database or cache is unreachable
+  # (down). It returns 200 with "status":"degraded" while background work is
+  # busy, which is not an outage, so 200 counts as up whatever the status word.
+  # The body check makes sure a 200 came from the hub, not a fallback page.
+  - name: Poh platform and API
+    slug: platform
+    icon: https://raw.githubusercontent.com/davidkorff/poh-status/master/assets/poh-icon.png
+    url: https://askpoh.com/health
+    expectedStatusCodes:
+      - 200
+    __dangerous__body_down_if_regex_missing: '"status":\s*"(healthy|degraded)"'
+  - name: Poh web app
+    slug: web-app
+    icon: https://raw.githubusercontent.com/davidkorff/poh-status/master/assets/poh-icon.png
+    url: https://askpoh.com/app/
+    expectedStatusCodes:
+      - 200
+  - name: Public website
+    slug: website
+    icon: https://raw.githubusercontent.com/davidkorff/poh-status/master/assets/poh-icon.png
+    url: https://askpoh.com
+    expectedStatusCodes:
+      - 200
+
+assignees:
+  - davidkorff
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.askpoh.com
+  name: Poh Service Status
+  logoUrl: https://raw.githubusercontent.com/davidkorff/poh-status/master/assets/poh-icon.png
+  favicon: https://raw.githubusercontent.com/davidkorff/poh-status/master/assets/poh-icon.png
+  introTitle: "Poh service status"
+  introMessage: "Automated checks of the Poh platform, web app and public website run every few minutes from outside our hosting provider. To report a problem, email support@askpoh.com."
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: askpoh.com
+      href: https://askpoh.com
