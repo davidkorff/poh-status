@@ -4,18 +4,20 @@
     "url": "https://askpoh.com/health",
     "icon": "https://raw.githubusercontent.com/davidkorff/poh-status/master/assets/poh-icon.png",
     "slug": "platform",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 349,
-    "timeDay": 1708,
-    "timeWeek": 541,
-    "timeMonth": 349,
-    "timeYear": 349,
-    "dailyMinutesDown": {}
+    "status": "up",
+    "uptime": "99.92%",
+    "uptimeDay": "98.81%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.92%",
+    "uptimeYear": "99.92%",
+    "time": 333,
+    "timeDay": 1162,
+    "timeWeek": 488,
+    "timeMonth": 333,
+    "timeYear": 333,
+    "dailyMinutesDown": {
+      "2026-12-16": 17
+    }
   },
   {
     "name": "Poh web app",
