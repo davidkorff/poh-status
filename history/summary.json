@@ -5,16 +5,16 @@
     "icon": "https://raw.githubusercontent.com/davidkorff/poh-status/master/assets/poh-icon.png",
     "slug": "platform",
     "status": "up",
-    "uptime": "99.89%",
+    "uptime": "99.90%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.71%",
-    "uptimeMonth": "99.89%",
-    "uptimeYear": "99.89%",
-    "time": 427,
-    "timeDay": 225,
-    "timeWeek": 725,
-    "timeMonth": 427,
-    "timeYear": 427,
+    "uptimeMonth": "99.90%",
+    "uptimeYear": "99.90%",
+    "time": 423,
+    "timeDay": 327,
+    "timeWeek": 741,
+    "timeMonth": 423,
+    "timeYear": 423,
     "dailyMinutesDown": {
       "2026-12-16": 29
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 157,
-    "timeDay": 216,
-    "timeWeek": 168,
-    "timeMonth": 157,
-    "timeYear": 157,
+    "time": 161,
+    "timeDay": 241,
+    "timeWeek": 186,
+    "timeMonth": 161,
+    "timeYear": 161,
     "dailyMinutesDown": {}
   },
   {
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 234,
-    "timeDay": 297,
-    "timeWeek": 261,
-    "timeMonth": 234,
-    "timeYear": 234,
+    "time": 242,
+    "timeDay": 394,
+    "timeWeek": 290,
+    "timeMonth": 242,
+    "timeYear": 242,
     "dailyMinutesDown": {}
   }
 ]
