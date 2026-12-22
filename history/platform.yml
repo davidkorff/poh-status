@@ -1,7 +1,7 @@
 url: https://askpoh.com/health
-status: down
-code: 503
-responseTime: 3026
-lastUpdated: 2026-12-22T05:58:22.583Z
+status: up
+code: 200
+responseTime: 64
+lastUpdated: 2026-12-22T06:15:00.167Z
 startTime: 2026-12-01T04:34:25.576Z
 generator: Upptime <https://github.com/upptime/upptime>
